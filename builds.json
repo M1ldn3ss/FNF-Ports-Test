@@ -1,0 +1,75 @@
+{
+ "indie-cross": {
+  "web": {
+   "build": 51,
+   "date": "2026-12-03"
+  },
+  "android": {
+   "build": 37,
+   "date": "2026-12-03"
+  }
+ },
+ "bobs-onslaught": {
+  "android": {
+   "build": 27,
+   "date": "2026-11-29"
+  }
+ },
+ "vs-afton": {
+  "web": {
+   "build": 21,
+   "date": "2026-12-03"
+  },
+  "android": {
+   "build": 25,
+   "date": "2026-12-03"
+  }
+ },
+ "vs-fnaf2": {
+  "web": {
+   "build": 28,
+   "date": "2026-12-01"
+  },
+  "android": {
+   "build": 15,
+   "date": "2026-12-02"
+  }
+ },
+ "vs-tricky": {
+  "web": {
+   "build": 18,
+   "date": "2026-12-03"
+  },
+  "android": {
+   "build": 11,
+   "date": "2026-12-03"
+  }
+ },
+ "vs-whitty": {
+  "web": {
+   "build": 6,
+   "date": "2026-12-03"
+  },
+  "android": {
+   "build": 6,
+   "date": "2026-12-03"
+  }
+ },
+ "vs-hex": {
+  "web": {
+   "build": 12,
+   "date": "2026-12-03"
+  },
+  "android": {
+   "build": 7,
+   "date": "2026-12-03"
+  }
+ },
+ "vs-qt": {
+  "web": {
+   "build": 2,
+   "date": "2026-12-03"
+  }
+ },
+ "_generated": "2026-12-03T21:21Z"
+}
